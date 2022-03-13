@@ -23,5 +23,4 @@ page_사대부고1
 * 으아아라랑러ㅏㅇ러ㅏㅇ러ㅏ라라라 ㄹ
 * [그가 좋아하는 것](https://blog.kakaocdn.net/dn/cO3aNt/btqNqC6nkl7/t2D9attthY1rzHGGIOtpi0/img.png)
 
-2. 내가 좋아하는 것
-http://www.ikunkang.com/news/articleView.html?idxno=32320
+2. [내가 좋아하는 것](http://www.ikunkang.com/news/articleView.html?idxno=32320)
